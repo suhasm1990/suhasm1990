@@ -2,9 +2,9 @@
 
 # Hey, I'm Suhas Mallesh 👋
 
-### Senior Software Engineer · Backend Engineer · Infrastructure Engineer · AI/ML Enthusiast
+### Staff Software Engineer · AI Engineer · Distributed Systems Architect
 
-*Building production-grade AI systems at the intersection of backend engineering and intelligent automation*
+*Architecting high-scale distributed systems and production-grade Agentic AI platforms*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/suhasmallesh)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@suhasmallesh)
@@ -16,76 +16,81 @@
 
 ---
 
-## 🚀 About Me
+## 🚀 Executive Summary & Focus
 
-I'm a **Senior Software Engineer** with 12+ years of backend engineering experience, currently working at [Bamboo Health](https://bamboohealth.com). I specialize in building scalable microservices, AWS-native architectures, and production AI/ML systems.
+I am a **Staff Software Engineer & AI Engineer** with 12+ years of experience designing, architecting, and scaling enterprise distributed backends, cloud-native infrastructures, and production AI platforms.
 
-I'm on an active journey into **AI Agent Engineering**, building agentic systems with LangGraph, CrewAI, and MCP on top of my backend and cloud infrastructure foundations.
-
-📝 I regularly write about AWS cost optimization, backend architecture, and AI/ML on **[dev.to](https://dev.to/suhas_mallesh)** and **[Medium](https://medium.com/@suhasmallesh)**.
-
----
-
-## 🧠 What I'm Working On
-
-- 🤖 Building AI agents with **LangGraph**, **CrewAI**, and **Model Context Protocol (MCP)**
-- ☁️ Deep-diving into **MLOps** and AI platform engineering on AWS
-- 📚 Expanding my **dev.to AWS Cost Optimization** series (Terraform-based implementations)
-- 🏃 Training hard, staying sharp — fitness is part of the engineering discipline
+- 🤖 **Agentic AI & GenAI Systems**: Designing autonomous multi-agent architectures using **LangGraph**, **CrewAI**, and **Model Context Protocol (MCP)**, with production deployments on **AWS Bedrock** and **Claude**.
+- 🔍 **Enterprise RAG & Information Retrieval**: Implementing production-grade hybrid retrieval pipelines with **OpenSearch k-NN**, semantic embeddings, and context-aware reranking.
+- ⚡ **Distributed Systems & Event-Driven Architecture**: Architecting high-throughput, low-latency microservices with **Java / Spring Boot**, **Python / FastAPI**, **Apache Kafka**, and AWS-native serverless/container stacks (**ECS Fargate, Lambda, SQS, EventBridge**).
+- 🏗️ **Platform Engineering & FinOps**: Driving infrastructure as code with **Terraform**, CI/CD automation via **GitHub Actions**, and large-scale cloud cost optimization strategies.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Expertise
 
-### AI / ML
+### AI & Agentic Systems
 ![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Claude](https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white)
-![Amazon Titan](https://img.shields.io/badge/Amazon_Titan_Embeddings-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_(Anthropic)-D97757?style=flat-square&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG_Pipelines-8A2BE2?style=flat-square&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF4B4B?style=flat-square&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol_(MCP)-0A0A0A?style=flat-square&logoColor=white)
+![RAG Pipelines](https://img.shields.io/badge/Enterprise_RAG-8A2BE2?style=flat-square&logoColor=white)
+![Amazon Titan](https://img.shields.io/badge/Amazon_Titan-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 
-### Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+### Backend & Distributed Architecture
+![Java](https://img.shields.io/badge/Java_17+-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logoColor=white)
+![Python](https://img.shields.io/badge/Python_3.11+-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices_Architecture-FF6C37?style=flat-square&logoColor=white)
+![REST / gRPC](https://img.shields.io/badge/REST_&_gRPC-0052CC?style=flat-square&logoColor=white)
 
-### AWS
+### Cloud, Infrastructure & DevOps
+![AWS](https://img.shields.io/badge/AWS_Cloud-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![ECS Fargate](https://img.shields.io/badge/ECS_Fargate-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
-![ECS](https://img.shields.io/badge/ECS_Fargate-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![SQS](https://img.shields.io/badge/SQS-FF9900?style=flat-square&logo=amazonsqs&logoColor=white)
-![EventBridge](https://img.shields.io/badge/EventBridge-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazonaws&logoColor=white)
-
-### Infrastructure & DevOps
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![EventBridge & SQS](https://img.shields.io/badge/EventBridge_&_SQS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform_(IaC)-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### Databases
+### Data & Vector Stores
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![OpenSearch k-NN](https://img.shields.io/badge/OpenSearch_k--NN-005EB8?style=flat-square&logo=opensearch&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![OpenSearch k-NN](https://img.shields.io/badge/OpenSearch_k--NN-005EB8?style=flat-square&logo=opensearch&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-## ✍️ Latest Content
+---
 
-I write regularly about AWS architecture, cost optimization, and AI/ML engineering:
+## ✍️ Technical Writing & Publications
 
-- 📗 **[dev.to/suhas_mallesh](https://dev.to/suhas_mallesh)** — AWS Cost Optimization Series and AI Infrastructure Setup
-- 📘 **[medium.com/@suhasmallesh](https://medium.com/@suhasmallesh)** — Backend Engineering, Microservices, and AI System Design
+I regularly publish technical deep dives on distributed systems architecture, FinOps / AWS cost engineering, and production AI patterns:
+
+- 📗 **[dev.to/suhas_mallesh](https://dev.to/suhas_mallesh)** — AWS Cost Optimization Series, Infrastructure Automation, & AI Platform Setup
+- 📘 **[medium.com/@suhasmallesh](https://medium.com/@suhasmallesh)** — Backend Architecture, Multi-Agent Systems, & Enterprise LLM Design
+
+---
+
+## 📊 GitHub Metrics
+
+<div align="center">
+
+![Suhas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=suhasm1990&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=suhasm1990&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
 
 ---
 
 <div align="center">
 
-*"Ship production-grade systems. Write about what you learn. Keep building."*
+*"Architect resilient systems. Deploy reliable AI. Keep building."*
 
-⚡ Fun fact: I code, run trails, and hike 🏔️
+⚡ Trail runner & hiker 🏔️
 
 </div>
+
