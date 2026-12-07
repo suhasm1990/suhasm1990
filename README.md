@@ -2,7 +2,7 @@
 
 # Hey, I'm Suhas Mallesh 👋
 
-### Staff Software Engineer · AI Engineer · Multi-Cloud Solutions Architect
+### Senior Software Engineer · AI Engineer · Multi-Cloud Solutions Architect
 
 *Architecting enterprise distributed backends, multi-agent AI systems, and cloud platforms across AWS, GCP & Azure*
 
@@ -18,7 +18,7 @@
 
 ## 🚀 Executive Summary & Focus
 
-I am a **Staff Software Engineer & AI Engineer** with 12+ years of experience architecting and delivering enterprise-scale distributed systems, multi-agent AI platforms, and cloud infrastructure across **AWS**, **Google Cloud Platform (GCP)**, and **Microsoft Azure**.
+I am a **Senior Software Engineer & AI Engineer** with 12+ years of experience architecting and delivering enterprise-scale distributed systems, multi-agent AI platforms, and cloud infrastructure across **AWS**, **Google Cloud Platform (GCP)**, and **Microsoft Azure**.
 
 - 🤖 **Agentic AI & LLM Systems**: Architected production multi-agent systems using **LangGraph** (supervisor-router patterns, sub-agent orchestration, autonomous log remediation PR agents), **CrewAI**, and **Model Context Protocol (MCP)** across **AWS Bedrock**, **GCP Vertex AI**, and **Azure AI**.
 - 🔍 **Enterprise RAG & Multimodal Pipelines**: Built production GenAI retrieval architectures combining **OpenSearch k-NN**, **Amazon Titan Embeddings**, and **Amazon Textract** to semantically extract structured data from complex unstructured sources with 99.99% reliability.
